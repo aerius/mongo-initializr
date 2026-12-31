@@ -14,7 +14,7 @@ IMAGE_VERSIONS=(
 # Read in current version of the script
 BUILD_VERSION=$(<VERSION)
 
-for MONGO_VERSION in "${IMAGE_VERSIONS}"; do
+for MONGO_VERSION in "${IMAGE_VERSIONS[@]}"; do
   echo "# Processing - Mongo: ${MONGO_VERSION}"
   IMAGE_TAG="${BUILD_VERSION}-mongo_${MONGO_VERSION}"
 
